@@ -7,7 +7,9 @@
 
 ## Make the Virtual Machine: ##
 
-Before you begin, make sure you're developing on a case-sensitive filesystem. This is almost certainly the case for Linux users. People developing on OS X should make a case-sensitive disk image using Disk Utility and keep the checkout inside that image.
+Before you begin, make sure you're developing on a case-sensitive filesystem. This is almost certainly the case for Linux users. People developing on OS X should make a case-sensitive disk image using Disk Utility and keep the checkout inside that image. Here's what the congif should look like:
+
+![](http://i.imgur.com/l6CKweP.png)
 
 Check out or fork-and-check-out the EA Forum source. Check out the submodules (except config/cap-tasks, which is only relevant for production):
 
@@ -27,6 +29,8 @@ Start the paster server:
     vagrant@precise64:~$ cd /vagrant/r2
     vagrant@precise64:/vagrant/r2$ paster serve --reload development.ini
 
+Here's an example of the [command history](http://pastebin.com/CE1D7Zi4) from all the above steps, and the [full terminal output from this](http://pastebin.com/WhtptUhM). 
+
 ## Initial Configuration ##
 
 You can now point your browser to http://lesswrong.local:8080 and get sensible-looking pages. If that address doesn't work, try http://lesswrong.local:3000. An `admin` user has been created with a default password of `swordfish`.
@@ -41,15 +45,10 @@ The various testing methods (unit tests, manual tests, Selenium tests) are all s
 
 As you acquaint yourself with the EA Forum source, consider summarizing your insights in this wiki to lower the barrier to contribution from others.
 
-## Bugs ##
-
-Bugs/Issues are tracked on [Trello](https://trello.com/b/R3lEAwXo/effective-altruism-forum).
-
 ## Code ##
 
-TrikeApps updates the site based on pull requests through GitHub. 
+TrikeApps updates the site based on pull requests through GitHub - Peter is handling these at the moment. 
 
 # Additional Resources #
 
 * You can see questions and answers with a Less Wrong developer [here](http://lesswrong.com/lw/7x1/prize_for_the_best_introduction_to_the_lesswrong/) (note that the deadline has passed for the prize described in the post).
-
