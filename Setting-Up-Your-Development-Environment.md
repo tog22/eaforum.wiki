@@ -11,7 +11,7 @@ Before you begin, make sure you're developing on a case-sensitive filesystem. Th
 
 ![](http://i.imgur.com/l6CKweP.png)
 
-Check out or fork-and-check-out the EA Forum source. Check out the submodules (except config/cap-tasks, which is only relevant for production):
+[Check out or fork-and-check-out](git) the EA Forum source. Check out the submodules (except config/cap-tasks, which is only relevant for production):
 
     /path/to/lesswrong$ git submodule init
     /path/to/lesswrong$ git submodule deinit config/cap-tasks
