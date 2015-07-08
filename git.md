@@ -7,7 +7,7 @@ git clone https://github.com/tog22/eaforum.git
 
 This'll get you the master branch from which you can create your own development branch (see below). But if you like you can also clone all remote branches:
 
-git branch -a | grep -v HEAD | perl -ne 'chomp($_); s|^\*?\s*||; if (m|(.+)/(.+)| && not $d{$2}) {print qq(git branch --track $2 $1/$2\n)} else {$d{$_}=1}' | csh -xfs
+`git branch -a | grep -v HEAD | perl -ne 'chomp($_); s|^\*?\s*||; if (m|(.+)/(.+)| && not $d{$2}) {print qq(git branch --track $2 $1/$2\n)} else {$d{$_}=1}' | csh -xfs`
 
 (from http://stackoverflow.com/questions/67699/clone-all-remote-branches-with-git - optionally, see that)
 
