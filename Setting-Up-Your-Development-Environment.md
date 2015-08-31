@@ -21,9 +21,9 @@ Then `cd` to that disk image, and `git clone` the EA Forum within that disk imag
 
 Check out the submodules (except config/cap-tasks, which is only relevant for production):
 
-    /path/to/lesswrong$ git submodule init
-    /path/to/lesswrong$ git submodule deinit config/cap-tasks
-    /path/to/lesswrong$ git submodule update
+    /path/to/eaforum$ git submodule init
+    /path/to/eaforum$ git submodule deinit config/cap-tasks
+    /path/to/eaforum$ git submodule update
 
 
 ## Step 4: Run the Vagrantfile
