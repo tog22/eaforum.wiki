@@ -28,21 +28,10 @@ Check out the submodules (except config/cap-tasks, which is only relevant for pr
 
 ## Step 4: Run the Vagrantfile
 
-The `Vagrantfile` is in the root of the repository. `cd` there and run `vagrant up`, then wait a little.  It may take awhile.
+The `Vagrantfile` is in the root of the repository. `cd` there and run `vagrant up`, then wait a little.  It may take awhile. (Typical runtimes on Alex's laptop are 10-20-ish minutes.)
 
 
-## Step 5: Edit etc/hosts
-
- You should now have a running VM, but there are still a couple of things left to do:
-
-EA Forum likes to be served from a given domain. Make an entry in `/etc/hosts`:
-
-    127.0.0.1	lesswrong.local
-
-You may need to use `sudo vim` or something to edit it, as it's a readonly file by default.
-
-
-## Step 6: Start the Actual Server
+## Step 5: Start the Actual Server
 
 Start the paster server:
 
@@ -55,17 +44,17 @@ If you see `2015-07-05 23:00:23 : WSGIServer starting up`, that means the server
 Here's an example of the [command history](http://pastebin.com/CE1D7Zi4) from all the above steps, and the [full terminal output from this](http://pastebin.com/WhtptUhM). 
 
 
-## Step 7: Browse
+## Step 6: Browse
 
-You can now point your browser to http://lesswrong.local:8080 and get sensible-looking pages. If that address doesn't work, try http://lesswrong.local:3000. An `admin` user has been created with a default password of `swordfish`.
-
-
-## Step 8: Run Tests
-
-The various testing methods (unit tests, manual tests, Selenium tests) are all specified in the [hacking page](https://github.com/tricycle/lesswrong/wiki/Hacking-on-Less-Wrong).
+You can now point your browser to http://localhost:8080 and get sensible-looking pages. If that address doesn't work, try http://localhost:3000. An `admin` user has been created with a default password of `swordfish`.
 
 
-## Step 9: Contribute!
+## Step 7: Run Tests
+
+A partial implementation of manual tests is located in test/manual.txt; see issue #35 for the issue relating to automated testing.
+
+
+## Step 8: Contribute!
 
 TrikeApps updates the site based on pull requests through GitHub - Peter is handling these at the moment. 
 
