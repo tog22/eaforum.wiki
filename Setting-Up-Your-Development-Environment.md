@@ -9,11 +9,7 @@
 
 Before you begin, make sure you're developing on a case-sensitive filesystem. This is almost certainly the case for Linux users.
 
-If you're on OS X, (1) make a case-sensitive disk image using the application called `Disk Utility`.  Open `Disk Utility` and create a new disk image like here:
-
-![](http://i.imgur.com/l6CKweP.png)
-
-Then `cd` to that disk image, and `git clone` the EA Forum within that disk image.
+If you're on OS X, make a case-sensitive disk image. Then `cd` to that disk image, and `git clone` the EA Forum within that disk image.
 
 ## Step 3: Run the following submodules
 
