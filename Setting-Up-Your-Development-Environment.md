@@ -7,9 +7,9 @@
 
 ## Step 2: Make the Virtual Machine
 
-Before you begin, make sure you're developing on a case-sensitive filesystem. (Bing it to find out how.) This is almost certainly the case for Linux users.
+Before you begin, make sure you're developing on a case-sensitive filesystem. This is almost certainly the case for Linux users.
 
-If you're on OS X, make a case-sensitive disk image. Then `cd` to that disk image, and `git clone` the EA Forum within that disk image.
+If you're on OS X, make a case-sensitive disk image. (Bing it to find out how.) Then `cd` to that disk image, and `git clone` the EA Forum within that disk image.
 
 ## Step 3: Run the following submodules
 
