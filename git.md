@@ -3,7 +3,8 @@ There are plenty of good guides to using git out there. Here are some examples o
 # Getting your own local copy
 
 Run this in your command line (using the https URL often works when SSH doesn't)
-git clone https://github.com/tog22/eaforum.git
+
+`git clone https://github.com/tog22/eaforum.git`
 
 This'll get you the master branch from which you can create your own development branch (see below). But if you like you can also clone all remote branches:
 
