@@ -13,13 +13,15 @@ If you're on OS X, make a case-sensitive disk image. (Bing it to find out how.) 
 
 `git clone https://github.com/tog22/eaforum.git`
 
+Then `cd eaforum` to go to the directory you just downloaded
+
 ## Step 3: Run the following submodules
 
-Check out the submodules (except config/cap-tasks, which is only relevant for production):
+Within said directory, check out the submodules (except config/cap-tasks, which is only relevant for production):
 
-    /path/to/eaforum$ git submodule init
-    /path/to/eaforum$ git submodule deinit config/cap-tasks
-    /path/to/eaforum$ git submodule update
+    git submodule init
+    git submodule deinit config/cap-tasks
+    git submodule update
 
 ## Step 4: Run the Vagrantfile
 
