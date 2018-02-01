@@ -25,7 +25,7 @@ Within said directory, check out the submodules (except config/cap-tasks, which 
 
 ## Step 4: Run the Vagrantfile
 
-The `Vagrantfile` is in the root of the repository. `cd` there and run `vagrant up`, then wait a little.  It may take a while. (Typical runtimes on Alex's laptop are 10-20 minutes.)
+You installed Vagrant in step 1. Staying in the root directory of the repository, run `vagrant up`, then wait a little.  It may take a while. (Typical runtimes on Alex's laptop are 10-20 minutes.)
 
 ### Errors and Solutions
 
