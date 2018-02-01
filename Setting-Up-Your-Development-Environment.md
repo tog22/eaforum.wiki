@@ -9,7 +9,9 @@
 
 Before you begin, make sure you're developing on a case-sensitive filesystem. This is almost certainly the case for Linux users.
 
-If you're on OS X, make a case-sensitive disk image. (Bing it to find out how.) Then `cd` to that disk image, and `git clone` the EA Forum within that disk image.
+If you're on OS X, make a case-sensitive disk image. (Bing it to find out how.) Then `cd` to that disk image, then get the EA Forum development copy:
+
+`git clone https://github.com/tog22/eaforum.git`
 
 ## Step 3: Run the following submodules
 
